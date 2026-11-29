@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b1a7cf"/></pattern>
+    <pattern id="floor" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#eadbc6"/><path d="M0 28H28M28 0V28" fill="none" stroke="#b69776" opacity=".25"/></pattern>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#372652" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="560" height="480" rx="22" fill="#e8e4f5"/><rect width="560" height="480" fill="url(#dots)" opacity=".66"/>
+  <g fill="#605780" font-family="system-ui,sans-serif" font-size="12" letter-spacing="1"><text x="29" y="39">LIVING ROOM / TOP VIEW</text><text x="256" y="68">6.0 m</text><text transform="translate(85 261) rotate(-90)">4.5 m</text></g>
+  <path d="M107 76h376m-376-5v10m376-10v10M92 98v291m-5-291h10m-10 291h10" fill="none" stroke="#8a7fb0"/>
+  <rect x="110" y="98" width="370" height="291" rx="1" fill="url(#floor)" stroke="#48415d" stroke-width="16" filter="url(#shadow)"/>
+  <rect x="110" y="98" width="370" height="291" rx="1" fill="none" stroke="#fcf8ee" stroke-width="10"/>
+  <path d="M246 98h111" stroke="#adcddd" stroke-width="11"/><path d="M246 98h111" stroke="#527f9d" stroke-width="2"/>
+  <path d="M110 317v49" stroke="#eadbc6" stroke-width="16"/><path d="M110 366h48m0 0a48 48 0 0 0-48-48" fill="none" stroke="#a67a51" stroke-width="2"/>
+  <rect x="204" y="175" width="200" height="149" rx="9" fill="#b9a9cd" stroke="#8e7ba8"/>
+  <rect x="213" y="184" width="182" height="131" rx="5" fill="none" stroke="#f7effa" stroke-dasharray="4 5"/>
+  <g stroke="#685447" stroke-width="1.5" filter="url(#shadow)">
+    <rect x="225" y="121" width="157" height="64" rx="12" fill="#a67d62"/>
+    <path d="M237 131h133" stroke="#ddbaa1" stroke-width="8" stroke-linecap="round"/>
+    <rect x="237" y="143" width="41" height="33" rx="6" fill="#c6a28a"/><rect x="283" y="143" width="41" height="33" rx="6" fill="#c6a28a"/><rect x="329" y="143" width="41" height="33" rx="6" fill="#c6a28a"/>
+    <rect x="254" y="222" width="99" height="49" rx="20" fill="#79604f"/><path d="M269 234h69m-70 14h70" stroke="#c6a68a" opacity=".7"/>
+    <g transform="translate(149 195) rotate(-12 25 27)"><rect width="53" height="60" rx="9" fill="#9ba694"/><rect x="8" y="17" width="37" height="34" rx="5" fill="#bcc5b6"/></g>
+    <g transform="translate(407 255) rotate(13 25 27)"><rect width="49" height="56" rx="9" fill="#9ba694"/><rect x="7" y="17" width="35" height="31" rx="5" fill="#bcc5b6"/></g>
+    <rect x="247" y="348" width="120" height="22" rx="4" fill="#907461"/><rect x="268" y="350" width="79" height="6" rx="3" fill="#343145"/>
+  </g>
+  <g fill="#598371" stroke="#366354" stroke-width="1"><circle cx="443" cy="131" r="20" fill="#b48966"/><circle cx="434" cy="131" r="10"/><circle cx="449" cy="122" r="11"/><circle cx="449" cy="138" r="11"/><circle cx="164" cy="280" r="12"/><circle cx="173" cy="285" r="10"/><circle cx="161" cy="293" r="9"/></g>
+  <rect x="224" y="120" width="159" height="66" rx="3" fill="none" stroke="#5849c9" stroke-width="2"/>
+  <g fill="#fff" stroke="#5849c9" stroke-width="2"><rect x="220" y="116" width="8" height="8"/><rect x="379" y="116" width="8" height="8"/><rect x="220" y="182" width="8" height="8"/><rect x="379" y="182" width="8" height="8"/></g>
+  <path d="M391 430h91m-91-5v10m91-10v10" stroke="#756993"/><text x="427" y="447" fill="#605780" font-family="system-ui,sans-serif" font-size="11">1.5 m</text>
+</svg>
