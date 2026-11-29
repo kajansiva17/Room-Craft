@@ -2,7 +2,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: '/roomcraft/',
+  plugins: [react()],
+  base: "/Room-Craft/",
   plugins: [react()],
   server: {
     watch: { ignored: ['**/.qa/**', '**/.npm-cache/**', '**/docs/roomcraft.png'] }
